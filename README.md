@@ -1,9 +1,7 @@
 <table border="none">
   <tr>
     <td valign="center">
-      <a href="https://namemc.com/profile/89364996-9919-4ad6-8141-1ad40ab57683">
-        <img src="https://mc-heads.net/body/89364996-9919-4ad6-8141-1ad40ab57683/right" alt="Minecraft Skin" height="300px" />
-      </a>
+      <img src="https://mc-heads.net/body/89364996-9919-4ad6-8141-1ad40ab57683/right" alt="Minecraft Skin" height="300px" />
     </td>
     <td valign="top">
       <img src="https://readme-typing-svg.demolab.com?font=Fascinate&size=30&pause=1000&color=FFFFFF&center=false&vCenter=true&width=550&height=50&lines=Benvenuto+nel+mio+profilo+gitHub!;Welcome+to+my+gitHub+profile!" alt="Typing SVG" />
