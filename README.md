@@ -35,7 +35,7 @@
 
 **Daily Tools**
 
-[![My Skills](https://skillicons.dev/icons?i=discord,instagram,replit,vscode,obsidian,notion,github,ps,cmake)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=replit,vscode,obsidian,notion,github,ps,cmake)](https://skillicons.dev)
 
 ---
 
