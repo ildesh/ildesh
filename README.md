@@ -1,7 +1,7 @@
 <section>
   <div align="center">
     <img src="profile/skin1.png" alt="Minecraft Skin1" width="200" height="250" hspace="6" align="absmiddle" />
-    <a href="https://discord.com/users/163026753944551426">
+    <a style="text-decoration: none;" href="https://discord.com/users/163026753944551426">
       <img alt="discord-embed" src="https://lanyard.cnrad.dev/api/163026753944551426?showDisplayName=true&theme=dark&idleMessage=I'm%20probably%20studying%20or%20touching%20grass" width="320" height="165" hspace="6" align="absmiddle" />
     </a>
     <img src="profile/skin2.png" alt="Minecraft Skin2" width="200" height="250" hspace="6" align="absmiddle" />
