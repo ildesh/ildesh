@@ -1,22 +1,23 @@
-<table border="none">
-  <tr>
-    <td valign="center">
-      <img src="https://mc-heads.net/body/89364996-9919-4ad6-8141-1ad40ab57683/right" alt="Minecraft Skin" height="300px" />
-    </td>
-    <td valign="top">
-      <img src="https://readme-typing-svg.demolab.com?font=Fascinate&size=30&pause=1000&color=FFFFFF&center=false&vCenter=true&width=550&height=50&lines=Benvenuto+nel+mio+profilo+gitHub!;Welcome+to+my+gitHub+profile!" alt="Typing SVG" />
-      <br>
-      <a href="https://discord.com/users/163026753944551426">
-        <img alt="discord-embed" src="https://lanyard.cnrad.dev/api/163026753944551426?showDisplayName=true&theme=dark&idleMessage=I'm%20probably%20studying%20or%20touching%20grass" height="190px" />
-      </a>
-      <br><br>
-      <a href="https://twitch.tv/ildesh" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/ildesh-9146FF?style=for-the-badge&logo=twitch&logoColor=white" /></a>
-      <a href="https://instagram.com/desh_bert" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/desh_bert-E1306C?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-      <a href="https://twitter.com/Twitch_ildesh" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Twitch_ildesh-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-      <a href="https://youtube.com/@ild3sh" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/ild3sh-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
-    </td>
-  </tr>
-</table>
+<section>
+  <div align="center">
+    <img src="profile/skin1.png" alt="Minecraft Skin1" width="200" height="250" hspace="6" align="absmiddle" />
+    <a href="https://discord.com/users/163026753944551426">
+      <img alt="discord-embed" src="https://lanyard.cnrad.dev/api/163026753944551426?showDisplayName=true&theme=dark&idleMessage=I'm%20probably%20studying%20or%20touching%20grass" width="320" height="165" hspace="6" align="absmiddle" />
+    </a>
+    <img src="profile/skin2.png" alt="Minecraft Skin2" width="200" height="250" hspace="6" align="absmiddle" />
+  </div>
+  <div align="center">
+    <img src="https://readme-typing-svg.demolab.com?font=Fascinate&size=26&pause=1000&color=FFFFFF&center=true&vCenter=true&width=440&height=48&lines=Benvenuto+nel+mio+profilo+gitHub!;Welcome+to+my+gitHub+profile!" alt="Typing SVG" />
+  </div>
+  <div align="center">
+    <a href="https://twitch.tv/ildesh"><img src="https://img.shields.io/badge/ildesh-9146FF?style=for-the-badge&logo=twitch&logoColor=white" /></a>
+    <a href="https://instagram.com/desh_bert"><img src="https://img.shields.io/badge/desh_bert-E1306C?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+    <a href="https://twitter.com/Twitch_ildesh"><img src="https://img.shields.io/badge/Twitch_ildesh-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+    <a href="https://youtube.com/@ild3sh"><img src="https://img.shields.io/badge/ild3sh-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+  </div>
+</section>
+
+
 
 ---
 
@@ -53,6 +54,7 @@
 
 ---
 
+<!--
 ### 🎮 **Gaming Stats**
 
 <div style="display: flex; align-items: center; justify-content: flex-start; gap: 1rem; flex-wrap: wrap;">
@@ -76,6 +78,8 @@
     <img src="https://img.shields.io/badge/Overwatch%202-ildesh-F99E1A?style=for-the-badge&logo=overwatch&logoColor=white" alt="Overwatch 2" />
   </a>
 </div>
+
+-->
 
 > [!IMPORTANT]
 > 🇮🇹 $\rightarrow$ Sto avendo delle idee per vedere se riesco a creare delle card adatte per questi vari giochi
