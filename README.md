@@ -7,7 +7,7 @@
     <img src="profile/skin2.png" alt="Minecraft Skin2" width="200" height="250" hspace="6" align="absmiddle" />
   </div>
   <div align="center">
-    <img src="https://readme-typing-svg.demolab.com?font=Fascinate&size=26&pause=1000&color=FFFFFF&center=true&vCenter=true&width=440&height=48&lines=Benvenuto+nel+mio+profilo+gitHub!;Welcome+to+my+gitHub+profile!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fascinate&size=26&pause=1000&color=FFFFFF&center=true&vCenter=true&width=480&height=65&lines=Benvenuto+nel+mio+profilo+gitHub!;Welcome+to+my+gitHub+profile!" alt="Typing SVG" />
   </div>
   <div align="center">
     <a href="https://twitch.tv/ildesh"><img src="https://img.shields.io/badge/ildesh-9146FF?style=for-the-badge&logo=twitch&logoColor=white" /></a>
