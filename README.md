@@ -1,7 +1,7 @@
 <section>
   <div align="center">
     <img src="profile/skin1.png" alt="Minecraft Skin1" width="200" height="250" hspace="6" align="absmiddle" />
-    <a href="https://discord.com/users/163026753944551426">
+    <a style="text-decoration: none !important;" href="https://discord.com/users/163026753944551426">
       <img alt="discord-embed" src="https://lanyard.cnrad.dev/api/163026753944551426?showDisplayName=true&theme=dark&idleMessage=I'm%20probably%20studying%20or%20touching%20grass" width="320" height="165" hspace="6" align="absmiddle" />
     </a>
     <img src="profile/skin2.png" alt="Minecraft Skin2" width="200" height="250" hspace="6" align="absmiddle" />
@@ -21,7 +21,7 @@
 
 ---
 
-### 🛠️ **Tech Stack**
+### 🛠️ **Tech Stack & GitStats**
 
 **Languages I've learned**
 
@@ -38,21 +38,12 @@
 
 [![My Skills](https://skillicons.dev/icons?i=replit,vscode,obsidian,notion,github,ps,cmake)](https://skillicons.dev)
 
----
-
-### 📊 **GitHub Analytics**
 
 <div align="center">
-
-  <img src="profile/stats.svg" alt="Den's GitHub stats" />
-
+  <img src="https://github-readme-stats.vercel.app/api?username=ildesh&show_icons=true&theme=dark&hide=issues" alt="GitHub stats" />
   <br/>
-
-  <img src="https://github-profile-trophy.vercel.app/?username=ildesh&theme=radical&no-frame=true&margin-w=8" alt="Trophies" />
-
 </div>
 
----
 
 <!--
 ### 🎮 **Gaming Stats**
@@ -79,7 +70,7 @@
   </a>
 </div>
 
--->
+--> 
 
 > [!IMPORTANT]
 > 🇮🇹 $\rightarrow$ Sto avendo delle idee per vedere se riesco a creare delle card adatte per questi vari giochi
